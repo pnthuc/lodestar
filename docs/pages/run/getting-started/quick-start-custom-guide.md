@@ -632,10 +632,10 @@ Jul-31 13:39:29.000[]                 info: Synced - slot: 9634095 - head: 0x551
 
 > OPTIONAL: If you are running validators, you can check the validator client logs to ensure the validator keys exist, has been detected and decrypted.
 
-Here is an example command if you are running validators on Goerli with the lodestar-quickstart script:
+Here is an example command if you are running validators on Hoodi with the lodestar-quickstart script:
 
 ```
-sudo docker logs goerli-validator
+sudo docker logs hoodi-validator
 ```
 
 You should see something similar to:
@@ -665,6 +665,8 @@ Mar-31 15:27:38.865[]                 info: Published validator registrations to
 :::info
 It is normal to see `Error on getProposerDuties` in your validator logs as your beacon node and execution node sync up. Give it time.
 :::
+
+To compare public Ethereum and Hoodi block explorers, see the [Chain.Love Ethereum explorers directory](https://eth.chain.love/toolbox/explorers). Listings do not guarantee availability; check each explorer's supported network before use.
 
 ## Stop Containers
 
